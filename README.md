@@ -9,6 +9,17 @@ Minimal broken vs. valid XML test fixtures covering **50 high-frequency EU e-inv
 > **Test any XML or hybrid PDF online (100% EU processing, zero retention)**: [https://facturnorm.com/en/validate](https://facturnorm.com/en/validate)  
 > **100% Local In-Browser XML Viewer (0 bytes uploaded)**: [https://facturnorm.com/en/viewer](https://facturnorm.com/en/viewer)
 
+> **9 Free Zero-Upload Browser Tools** ([Viewer](https://facturnorm.com/en/viewer) · [Leitweg-ID](https://facturnorm.com/en/tools/leitweg-id-checker) · [EU VAT ID](https://facturnorm.com/en/tools/vat-id-checker) · [SEPA IBAN](https://facturnorm.com/en/tools/iban-checker) · [Profile Inspector](https://facturnorm.com/en/tools/profile-checker) · [2027 Deadline](https://facturnorm.com/en/tools/2027-check))  
+> **60-Rule Error Dictionary (DE / FR / EN)**: [https://facturnorm.com/en/errors](https://facturnorm.com/en/errors)
+
+## Quickstart: Run Zero-Dependency Fixture Check
+
+```bash
+node scripts/check-fixtures.mjs
+```
+
+Checks envelope well-formedness (`CII` / `UBL`), broken vs. valid pairing across all 100 XML fixtures, and embedded IBAN check digits locally with Node.js (zero npm dependencies).
+
 ## Complete 50-Rule Index
 
 | Rule Code | Severity | Business Terms | Broken Fixture | Valid Fixture | Fix Guides (EN / DE / FR) |
