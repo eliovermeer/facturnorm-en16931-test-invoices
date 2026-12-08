@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+                          xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+                          xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"
+                          xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100">
+  <!-- Minimal EN 16931 CII fixture excerpt for rule reproduction -->
+  <!-- BROKEN: Spaces and ° symbol inside Invoice ID (BT-1) -->
+  <ram:ExchangedDocument>
+    <ram:ID>FAC N° 2026-04</ram:ID>
+  </ram:ExchangedDocument>
+</rsm:CrossIndustryInvoice>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+                          xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+                          xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"
+                          xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100">
+  <!-- Minimal EN 16931 CII fixture excerpt for rule reproduction -->
+  <ram:SellerTradeParty>
+    <ram:Name>Atelier Exemple SAS</ram:Name>
+    <ram:SpecifiedLegalOrganization>
+      <!-- ERROR BR-FR-10: 14-digit SIRET put in BT-30 instead of 9-digit SIREN -->
+      <ram:ID schemeID="0002">73282932000074</ram:ID>
+    </ram:SpecifiedLegalOrganization>
+  </ram:SellerTradeParty>
+</rsm:CrossIndustryInvoice>

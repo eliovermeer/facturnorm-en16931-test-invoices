@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+                          xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+                          xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"
+                          xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100">
+  <!-- Minimal EN 16931 CII fixture excerpt for rule reproduction -->
+  <ram:ExchangedDocument>
+    <ram:ID>FA-2026-001</ram:ID>
+    <ram:TypeCode>380</ram:TypeCode>
+    <!-- PASS: All 3 mandatory French notes with PMD, PMT, AAB codes -->
+    <ram:IncludedNote>
+      <ram:Content>Taux des pénalités de retard : 3 fois le taux d'intérêt légal.</ram:Content>
+      <ram:SubjectCode>PMD</ram:SubjectCode>
+    </ram:IncludedNote>
+    <ram:IncludedNote>
+      <ram:Content>Indemnité forfaitaire de recouvrement : 40 EUR (Art. L441-10).</ram:Content>
+      <ram:SubjectCode>PMT</ram:SubjectCode>
+    </ram:IncludedNote>
+    <ram:IncludedNote>
+      <ram:Content>Pas d'escompte en cas de paiement anticipé.</ram:Content>
+      <ram:SubjectCode>AAB</ram:SubjectCode>
+    </ram:IncludedNote>
+  </ram:ExchangedDocument>
+</rsm:CrossIndustryInvoice>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+                          xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+                          xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"
+                          xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100">
+  <!-- Minimal EN 16931 CII fixture excerpt for rule reproduction -->
+  <!-- FIXED: Add Buyer Electronic Address BT-49 (e.g. schemeID 0225) -->
+  <ram:BuyerTradeParty>
+    <ram:Name>Client SAS</ram:Name>
+    <ram:URIUniversalCommunication>
+      <ram:URIID schemeID="0225">732829320_00074</ram:URIID>
+    </ram:URIUniversalCommunication>
+  </ram:BuyerTradeParty>
+</rsm:CrossIndustryInvoice>

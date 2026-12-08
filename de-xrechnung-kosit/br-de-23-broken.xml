@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+                          xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+                          xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"
+                          xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100">
+  <!-- Minimal EN 16931 CII fixture excerpt for rule reproduction -->
+  <!-- BROKEN: BT-81 = 58 without BG-17 IBAN (or combined with BG-18 / BG-19) -->
+  <ram:SpecifiedTradeSettlementPaymentMeans>
+    <ram:TypeCode>58</ram:TypeCode>
+  </ram:SpecifiedTradeSettlementPaymentMeans>
+</rsm:CrossIndustryInvoice>

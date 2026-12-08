@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+                          xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+                          xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"
+                          xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100">
+  <!-- Minimal EN 16931 CII fixture excerpt for rule reproduction -->
+  <!-- FIXED: Add BG-16 (TypeCode 58 = SEPA Credit Transfer) & BG-17 IBAN -->
+  <ram:ApplicableHeaderTradeSettlement>
+    <ram:InvoiceCurrencyCode>EUR</ram:InvoiceCurrencyCode>
+    <ram:SpecifiedTradeSettlementPaymentMeans>
+      <ram:TypeCode>58</ram:TypeCode>
+      <ram:PayeePartyCreditorFinancialAccount>
+        <ram:IBANID>DE89370400440532013000</ram:IBANID>
+      </ram:PayeePartyCreditorFinancialAccount>
+    </ram:SpecifiedTradeSettlementPaymentMeans>
+  </ram:ApplicableHeaderTradeSettlement>
+</rsm:CrossIndustryInvoice>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+                          xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+                          xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"
+                          xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100">
+  <!-- Minimal EN 16931 CII fixture excerpt for rule reproduction -->
+  <!-- FIXED: Add clean single email in BT-43 -->
+  <ram:DefinedTradeContact>
+    <ram:PersonName>Buchhaltung</ram:PersonName>
+    <ram:TelephoneUniversalCommunication><ram:CompleteNumber>+49 30 9876543</ram:CompleteNumber></ram:TelephoneUniversalCommunication>
+    <ram:EmailURIUniversalCommunication><ram:URIID>rechnungen@firma.de</ram:URIID></ram:EmailURIUniversalCommunication>
+  </ram:DefinedTradeContact>
+</rsm:CrossIndustryInvoice>

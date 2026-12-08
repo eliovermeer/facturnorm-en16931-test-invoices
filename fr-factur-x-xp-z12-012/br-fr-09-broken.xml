@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+                          xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+                          xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"
+                          xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100">
+  <!-- Minimal EN 16931 CII fixture excerpt for rule reproduction -->
+  <!-- BROKEN: SIRET (0009) has spaces or first 9 digits differ from SIREN (0002) -->
+  <ram:ID schemeID="0009">732 829 320 00074</ram:ID>
+  <ram:SpecifiedLegalOrganization>
+    <ram:ID schemeID="0002">888111222</ram:ID>
+  </ram:SpecifiedLegalOrganization>
+</rsm:CrossIndustryInvoice>

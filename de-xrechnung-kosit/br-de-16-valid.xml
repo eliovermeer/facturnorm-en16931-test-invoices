@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+                          xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+                          xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"
+                          xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100">
+  <!-- Minimal EN 16931 CII fixture excerpt for rule reproduction -->
+  <!-- FIXED: Add USt-IdNr. (VA / BT-31) or Steuernummer (FC / BT-32) -->
+  <ram:SellerTradeParty>
+    <ram:Name>Muster GmbH</ram:Name>
+    <ram:SpecifiedTaxRegistration>
+      <ram:ID schemeID="VA">DE123456789</ram:ID>
+    </ram:SpecifiedTaxRegistration>
+  </ram:SellerTradeParty>
+</rsm:CrossIndustryInvoice>

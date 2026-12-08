@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+                          xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+                          xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"
+                          xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100">
+  <!-- Minimal EN 16931 CII fixture excerpt for rule reproduction -->
+  <ram:SellerTradeParty>
+    <ram:Name>Muster GmbH</ram:Name>
+    <!-- PASS: All 3 BG-6 elements (PersonName, Telephone, Email) present -->
+    <ram:DefinedTradeContact>
+      <ram:PersonName>Max Mustermann</ram:PersonName>
+      <ram:TelephoneUniversalCommunication>
+        <ram:CompleteNumber>+49 30 1234567</ram:CompleteNumber>
+      </ram:TelephoneUniversalCommunication>
+      <ram:EmailURIUniversalCommunication>
+        <ram:URIID>rechnung@muster-gmbh.de</ram:URIID>
+      </ram:EmailURIUniversalCommunication>
+    </ram:DefinedTradeContact>
+  </ram:SellerTradeParty>
+</rsm:CrossIndustryInvoice>

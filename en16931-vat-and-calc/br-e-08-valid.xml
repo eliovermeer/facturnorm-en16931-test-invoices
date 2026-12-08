@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
+                          xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
+                          xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100"
+                          xmlns:qdt="urn:un:unece:uncefact:data:standard:QualifiedDataType:100">
+  <!-- Minimal EN 16931 CII fixture excerpt for rule reproduction -->
+  <!-- FIXED: BasisAmount equals exact sum of E-rated lines/charges minus allowances -->
+  <ram:ApplicableTradeTax>
+    <ram:CalculatedAmount>0.00</ram:CalculatedAmount>
+    <ram:TypeCode>VAT</ram:TypeCode>
+    <ram:ExemptionReason>Steuerfreie Leistung gem. § 4 Nr. 14 UStG</ram:ExemptionReason>
+    <ram:BasisAmount>200.00</ram:BasisAmount>
+    <ram:CategoryCode>E</ram:CategoryCode>
+    <ram:RateApplicablePercent>0.00</ram:RateApplicablePercent>
+  </ram:ApplicableTradeTax>
+</rsm:CrossIndustryInvoice>
